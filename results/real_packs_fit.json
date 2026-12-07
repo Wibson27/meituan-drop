@@ -1,0 +1,308 @@
+{
+ "packs": [
+  {
+   "id": "Gens Ace 8000 100C hard case",
+   "mass": 0.737,
+   "dims": [
+    157,
+    53,
+    43
+   ],
+   "src": "gensace.de, digitec.ch, discountrcparts.com listings (155-159 x 52-55 x 42-44 mm, 737-752 g)"
+  },
+  {
+   "id": "Lumenier 8000 25C",
+   "mass": 0.735,
+   "dims": [
+    170,
+    60,
+    35
+   ],
+   "src": "racedayquads.com listing"
+  },
+  {
+   "id": "CNHL 8000 30C (soft)",
+   "mass": 0.771,
+   "dims": [
+    170,
+    65,
+    39
+   ],
+   "src": "drone-fpv-racer.com listing"
+  },
+  {
+   "id": "Turnigy High Capacity 8000 20C",
+   "mass": 0.802,
+   "dims": [
+    168,
+    60,
+    40
+   ],
+   "src": "hobbyking.com listing"
+  },
+  {
+   "id": "Tattu 8000 25C",
+   "mass": 0.785,
+   "dims": [
+    165,
+    65,
+    53
+   ],
+   "src": "getfpv.com listing"
+  },
+  {
+   "id": "CNHL Racing 8000 120C hard case",
+   "mass": 0.652,
+   "dims": [
+    139,
+    47,
+    48
+   ],
+   "src": "chinahobbyline.com listing (+-1-5 mm, +-5 g)"
+  }
+ ],
+ "fit": {
+  "quad8k": {
+   "Gens Ace 8000 100C hard case": {
+    "fits": true,
+    "clashes": [],
+    "free_height_mm": 42.7,
+    "free_length_mm": 156.0,
+    "box_mm": [
+     53,
+     157,
+     43
+    ]
+   },
+   "Lumenier 8000 25C": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      0.6
+     ]
+    ],
+    "free_height_mm": 34.5,
+    "free_length_mm": 169.0,
+    "box_mm": [
+     60,
+     170,
+     35
+    ]
+   },
+   "CNHL 8000 30C (soft)": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      525.0
+     ]
+    ],
+    "free_height_mm": 34.8,
+    "free_length_mm": 169.0,
+    "box_mm": [
+     65,
+     170,
+     39
+    ]
+   },
+   "Turnigy High Capacity 8000 20C": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      301.1
+     ]
+    ],
+    "free_height_mm": 37.0,
+    "free_length_mm": 167.0,
+    "box_mm": [
+     60,
+     168,
+     40
+    ]
+   },
+   "Tattu 8000 25C": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      2884.4
+     ]
+    ],
+    "free_height_mm": 39.5,
+    "free_length_mm": 164.0,
+    "box_mm": [
+     65,
+     165,
+     53
+    ]
+   },
+   "CNHL Racing 8000 120C hard case": {
+    "fits": true,
+    "clashes": [],
+    "free_height_mm": 47.7,
+    "free_length_mm": 138.0,
+    "box_mm": [
+     47,
+     139,
+     48
+    ]
+   }
+  },
+  "quad": {
+   "Gens Ace 8000 100C hard case": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      2004.4
+     ],
+     [
+      "up_lidar_cradle",
+      2771.6
+     ],
+     [
+      "lidar_up_TF-Luna_housing",
+      2668.4
+     ],
+     [
+      "lidar_up_TF-Luna_connector",
+      234.9
+     ]
+    ],
+    "free_height_mm": 32.9,
+    "free_length_mm": 156.0,
+    "box_mm": [
+     53,
+     157,
+     43
+    ]
+   },
+   "Lumenier 8000 25C": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      2023.2
+     ]
+    ],
+    "free_height_mm": 24.7,
+    "free_length_mm": 169.0,
+    "box_mm": [
+     60,
+     170,
+     35
+    ]
+   },
+   "CNHL 8000 30C (soft)": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      3282.1
+     ],
+     [
+      "up_lidar_cradle",
+      1768.0
+     ],
+     [
+      "lidar_up_TF-Luna_connector",
+      201.0
+     ]
+    ],
+    "free_height_mm": 24.7,
+    "free_length_mm": 169.0,
+    "box_mm": [
+     65,
+     170,
+     39
+    ]
+   },
+   "Turnigy High Capacity 8000 20C": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      2943.7
+     ],
+     [
+      "up_lidar_cradle",
+      2303.6
+     ],
+     [
+      "lidar_up_TF-Luna_housing",
+      437.6
+     ],
+     [
+      "lidar_up_TF-Luna_connector",
+      234.9
+     ]
+    ],
+    "free_height_mm": 26.1,
+    "free_length_mm": 167.0,
+    "box_mm": [
+     60,
+     168,
+     40
+    ]
+   },
+   "Tattu 8000 25C": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      8990.3
+     ],
+     [
+      "top_window_PC",
+      1075.2
+     ],
+     [
+      "up_lidar_cradle",
+      4206.8
+     ],
+     [
+      "lidar_up_TF-Luna_housing",
+      8024.6
+     ]
+    ],
+    "free_height_mm": 28.2,
+    "free_length_mm": 164.0,
+    "box_mm": [
+     65,
+     165,
+     53
+    ]
+   },
+   "CNHL Racing 8000 120C hard case": {
+    "fits": false,
+    "clashes": [
+     [
+      "canopy_shell",
+      1696.2
+     ],
+     [
+      "up_lidar_cradle",
+      3551.6
+     ],
+     [
+      "lidar_up_TF-Luna_housing",
+      6387.1
+     ],
+     [
+      "lidar_up_TF-Luna_connector",
+      234.9
+     ]
+    ],
+    "free_height_mm": 34.9,
+    "free_length_mm": 138.0,
+    "box_mm": [
+     47,
+     139,
+     48
+    ]
+   }
+  }
+ }
+}

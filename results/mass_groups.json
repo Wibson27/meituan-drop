@@ -1,0 +1,38 @@
+{
+ "quad": {
+  "Frame, arms, clamps, motor mounts": 688.2499999999992,
+  "Motors and props": 334.79999999999995,
+  "ESCs, pods and wiring": 102.31999999999998,
+  "Flight controller, power, GPS, radio, battery tray": 173.07999999999998,
+  "Battery": 414.0,
+  "Sensors and camera": 69.60000000000001,
+  "Rod rail (rod left out) and winch": 105.43,
+  "Landing gear": 300.3100000000001,
+  "Covers: canopy, windows, skirts": 127.19000000000003,
+  "Allowance": 35.0
+ },
+ "octo": {
+  "Frame, arms, clamps, motor mounts": 1472.3400000000004,
+  "Motors and props": 669.6,
+  "ESCs, pods and wiring": 275.0400000000001,
+  "Flight controller, power, GPS, radio, battery tray": 173.07999999999998,
+  "Battery": 414.0,
+  "Sensors and camera": 69.34000000000002,
+  "Rod rail (rod left out) and winch": 105.5,
+  "Landing gear": 313.4000000000001,
+  "Covers: canopy, windows, skirts": 174.69999999999993,
+  "Allowance": 35.0
+ },
+ "quad8k": {
+  "Frame, arms, clamps, motor mounts": 529.3299999999996,
+  "Motors and props": 334.79999999999995,
+  "ESCs, pods and wiring": 105.31999999999998,
+  "Flight controller, power, GPS, radio, battery tray": 156.88999999999993,
+  "Battery": 652.0,
+  "Sensors and camera": 67.34000000000002,
+  "Rod rail (rod left out) and winch": 84.69999999999997,
+  "Landing gear": 293.7500000000001,
+  "Covers: canopy, windows, skirts": 144.71999999999997,
+  "Allowance": 35.0
+ }
+}

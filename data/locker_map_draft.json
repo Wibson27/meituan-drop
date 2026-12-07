@@ -1,0 +1,29 @@
+{
+  "_status": "DRAFT from online specs of Meituan-style lockers, NOT measured. Confirm every number at the East Gate locker (one straight-on photo with an A4 sheet taped to a door is enough).",
+  "_sources": [
+    "Gaosheng Weiye pickup locker (coffeeji.cn/mobile/product/qc/17.html): cabinet 2040 H x 660 W x 400 D; small 150 H x 260 W x 360 D; large 200 H x 260 W x 360 D; main 14 + secondary 16 compartments",
+    "Jinlinbao delivery cabinet (jinlinbao.com/productinfo2.html): 250 W x 320 D, 220 H large / 140 H medium",
+    "Zhejiang news 2021: two compartment sizes, small ones more numerous",
+    "Rifqi's memory: the top 3-4 and bottom 3-4 rows are a different (larger) size than the smaller middle rows"
+  ],
+  "tag_id": 7,
+  "tag_size_m": 0.15,
+  "tag_position": "top-left corner of the cabinet frame, centre 0.10 m in from the left edge, 0.10 m below the top",
+  "cabinet_m": {"width": 0.66, "height": 2.04, "depth": 0.40, "columns": 2},
+  "door_m": {"width": 0.30, "thickness": 0.006, "hinge": "outer side of each column (to confirm)", "opens_deg": 90},
+  "rows_top_to_bottom": [
+    {"row": 1, "size": "large", "opening_h_m": 0.20, "reachable": false, "why": "under the canopy, ~1.85 m up; check clearance"},
+    {"row": 2, "size": "large", "opening_h_m": 0.20, "reachable": true},
+    {"row": 3, "size": "large", "opening_h_m": 0.20, "reachable": true},
+    {"row": 4, "size": "small", "opening_h_m": 0.15, "reachable": true},
+    {"row": 5, "size": "small", "opening_h_m": 0.15, "reachable": true},
+    {"row": 6, "size": "small", "opening_h_m": 0.15, "reachable": true},
+    {"row": 7, "size": "small", "opening_h_m": 0.15, "reachable": true},
+    {"row": 8, "size": "large", "opening_h_m": 0.20, "reachable": true},
+    {"row": 9, "size": "large", "opening_h_m": 0.20, "reachable": false, "why": "below ~0.5 m: ground effect and people's legs"},
+    {"row": 10, "size": "large", "opening_h_m": 0.20, "reachable": false, "why": "lowest row"}
+  ],
+  "compartment_opening_m": {"width": 0.26, "depth": 0.36},
+  "pitch_m": {"column": 0.33, "row_gap": 0.018},
+  "numbering": "UNKNOWN: record how compartment numbers map to rows and columns on site"
+}

@@ -1,0 +1,116 @@
+{
+ "quad|as designed": {
+  "empty_g": 2350.0,
+  "takeoff_g": 3150.0000000000005,
+  "P_empty_W": 316.52603323898535,
+  "P_bag_W": 491.2170949959426,
+  "usable_Wh": 61.6,
+  "E_bag_back_Wh": 60.459997719418624,
+  "share_bag_back": 0.9814934694710815,
+  "E_bag_whole_Wh": 74.90737871790282,
+  "share_bag_whole": 1.21602887529063,
+  "hover_min_bag": 7.5241681074444875,
+  "battery": "Gens Ace 4S 5200 LiPo (Parts tab)"
+ },
+ "quad|lighter build": {
+  "empty_g": 2140.428554861532,
+  "takeoff_g": 2940.4285548615326,
+  "P_empty_W": 275.14317591884907,
+  "P_bag_W": 443.02026149939576,
+  "usable_Wh": 61.6,
+  "E_bag_back_Wh": 53.65450343347372,
+  "share_bag_back": 0.8710146661278201,
+  "E_bag_whole_Wh": 67.53682014067074,
+  "share_bag_whole": 1.096376950335564,
+  "hover_min_bag": 8.3427335523909,
+  "battery": "Gens Ace 4S 5200 LiPo (Parts tab)"
+ },
+ "quad|Li-ion pack": {
+  "empty_g": 2536.0,
+  "takeoff_g": 3336.0000000000005,
+  "P_empty_W": 354.8391379872693,
+  "P_bag_W": 535.3609681638274,
+  "usable_Wh": 103.68,
+  "E_bag_back_Wh": 66.7277999523137,
+  "share_bag_back": 0.6435937495400627,
+  "E_bag_whole_Wh": 81.65862177566683,
+  "share_bag_whole": 0.7876024476819717,
+  "hover_min_bag": 11.619823576858812,
+  "battery": "4S2P 21700 Li-ion (8 x Molicel P45B, 4.5 Ah)"
+ },
+ "quad|lighter + Li-ion": {
+  "empty_g": 2326.428554861532,
+  "takeoff_g": 3126.4285548615326,
+  "P_empty_W": 311.77567016353345,
+  "P_bag_W": 485.71375743764446,
+  "usable_Wh": 103.68,
+  "E_bag_back_Wh": 59.680799540949316,
+  "share_bag_back": 0.5756249955724277,
+  "E_bag_whole_Wh": 74.06574416122244,
+  "share_bag_whole": 0.7143686743945065,
+  "hover_min_bag": 12.80754334161231,
+  "battery": "4S2P 21700 Li-ion (8 x Molicel P45B, 4.5 Ah)"
+ },
+ "quad|savings_g": {
+  "titanium_screws": 64.32649681528665,
+  "lighter_prints": 145.2449483231811
+ },
+ "quad|max_empty_for_70pct_g": 1791.4922948590267,
+ "octo|as designed": {
+  "empty_g": 3702.0,
+  "takeoff_g": 4502.0,
+  "P_empty_W": 442.5346340542083,
+  "P_bag_W": 593.4728829423473,
+  "usable_Wh": 61.6,
+  "E_bag_back_Wh": 77.85853700654772,
+  "share_bag_back": 1.263937289067333,
+  "E_bag_whole_Wh": 90.33559484474523,
+  "share_bag_whole": 1.4664869292978122,
+  "hover_min_bag": 6.227748741738292,
+  "battery": "Gens Ace 4S 5200 LiPo (Parts tab)"
+ },
+ "octo|lighter build": {
+  "empty_g": 3333.436577945349,
+  "takeoff_g": 4133.436577945349,
+  "P_empty_W": 378.1211228270601,
+  "P_bag_W": 522.1070546836659,
+  "usable_Wh": 61.6,
+  "E_bag_back_Wh": 67.52780857816178,
+  "share_bag_back": 1.0962306587363926,
+  "E_bag_whole_Wh": 79.4278125459926,
+  "share_bag_whole": 1.2894125413310487,
+  "hover_min_bag": 7.079007967512203,
+  "battery": "Gens Ace 4S 5200 LiPo (Parts tab)"
+ },
+ "octo|Li-ion pack": {
+  "empty_g": 3888.0,
+  "takeoff_g": 4688.0,
+  "P_empty_W": 476.30158669973554,
+  "P_bag_W": 630.6291599387324,
+  "usable_Wh": 103.68,
+  "E_bag_back_Wh": 83.25704035710395,
+  "share_bag_back": 0.8030192935677464,
+  "E_bag_whole_Wh": 96.01535017614668,
+  "share_bag_whole": 0.9260739793224023,
+  "hover_min_bag": 9.864434433390885,
+  "battery": "4S2P 21700 Li-ion (8 x Molicel P45B, 4.5 Ah)"
+ },
+ "octo|lighter + Li-ion": {
+  "empty_g": 3519.436577945349,
+  "takeoff_g": 4319.436577945349,
+  "P_empty_W": 410.20633113357576,
+  "P_bag_W": 557.7419315700328,
+  "usable_Wh": 103.68,
+  "E_bag_back_Wh": 72.67947539553833,
+  "share_bag_back": 0.7009980265773372,
+  "E_bag_whole_Wh": 84.87413222406448,
+  "share_bag_whole": 0.8186162444450663,
+  "hover_min_bag": 11.153545480234145,
+  "battery": "4S2P 21700 Li-ion (8 x Molicel P45B, 4.5 Ah)"
+ },
+ "octo|savings_g": {
+  "titanium_screws": 108.24191082802525,
+  "lighter_prints": 260.32151122662526
+ },
+ "octo|max_empty_for_70pct_g": 2361.16904349477
+}

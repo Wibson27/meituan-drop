@@ -1,0 +1,21 @@
+# everything the pipeline writes lands in pipeline/ and is rebuilt by run_all.sh
+pipeline/*.step
+pipeline/*.glb
+pipeline/*.blend
+pipeline/*.blend1
+pipeline/*.npz
+pipeline/*.mp4
+pipeline/*.png
+pipeline/*.json
+pipeline/*.csv
+pipeline/*.txt
+pipeline/*.log
+pipeline/frames_*/
+pipeline/docs/node_modules/
+pipeline/docs/*.docx
+pipeline/docs/package-lock.json
+__pycache__/
+*.pyc
+*.pdf
+.DS_Store
+Thumbs.db

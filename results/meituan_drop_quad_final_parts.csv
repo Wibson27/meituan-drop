@@ -1,0 +1,416 @@
+group,part,category,mass_g,x,y,z,source
+frame,top_plate_CF2mm,frame,101.22,0.1,0.5,13.0,"CNC 2 mm 3K carbon plate (design, DXF from STEP)"
+frame,bottom_plate_CF2mm,frame,101.67,0.0,0.0,-13.0,CNC 2 mm 3K carbon plate (design)
+arms/arm_1,arm_1_tube_CF20x18,frame,22.83,119.9,119.9,0.0,3K roll-wrapped carbon tube 20/18 mm x 239 mm
+arms/arm_1,arm_1_clamp_upper,printed,14.34,57.4,57.4,7.1,
+arms/arm_1,arm_1_clamp_lower,printed,14.34,57.4,57.4,-7.1,
+arms/arm_1,arm_1_clamp_66_-13.5_screw,fastener,2.43,56.2,37.1,0.3,
+arms/arm_1,arm_1_clamp_66_-13.5_nut,fastener,0.45,56.2,37.1,-15.5,
+arms/arm_1,arm_1_clamp_66_-13.5_nut_nylon,fastener,0.01,56.2,37.1,-17.5,
+arms/arm_1,arm_1_clamp_66_13.5_screw,fastener,2.43,37.1,56.2,0.3,
+arms/arm_1,arm_1_clamp_66_13.5_nut,fastener,0.45,37.1,56.2,-15.5,
+arms/arm_1,arm_1_clamp_66_13.5_nut_nylon,fastener,0.01,37.1,56.2,-17.5,
+arms/arm_1,arm_1_clamp_86_-13.5_screw,fastener,2.43,70.4,51.3,0.3,
+arms/arm_1,arm_1_clamp_86_-13.5_nut,fastener,0.45,70.4,51.3,-15.5,
+arms/arm_1,arm_1_clamp_86_-13.5_nut_nylon,fastener,0.01,70.4,51.3,-17.5,
+arms/arm_1,arm_1_clamp_86_13.5_screw,fastener,2.43,51.3,70.4,0.3,
+arms/arm_1,arm_1_clamp_86_13.5_nut,fastener,0.45,51.3,70.4,-15.5,
+arms/arm_1,arm_1_clamp_86_13.5_nut_nylon,fastener,0.01,51.3,70.4,-17.5,
+arms/arm_1,arm_1_mount_saddle,printed,15.28,194.5,194.5,6.9,
+arms/arm_1,arm_1_mount_cap,printed,15.0,194.5,194.5,-6.8,
+arms/arm_1,arm_1_motor_plate,printed,11.43,195.3,195.3,14.5,
+arms/arm_1,arm_1_mount_screw_-1-1,fastener,2.43,194.5,173.2,3.3,
+arms/arm_1,arm_1_mount_nut_-1-1,fastener,0.45,194.5,173.2,-10.5,
+arms/arm_1,arm_1_mount_nut_-1-1_nylon,fastener,0.01,194.5,173.2,-12.5,
+arms/arm_1,arm_1_mount_screw_-11,fastener,2.43,173.2,194.5,3.3,
+arms/arm_1,arm_1_mount_nut_-11,fastener,0.45,173.2,194.5,-10.5,
+arms/arm_1,arm_1_mount_nut_-11_nylon,fastener,0.01,173.2,194.5,-12.5,
+arms/arm_1,arm_1_mount_screw_1-1,fastener,2.43,215.7,194.5,3.3,
+arms/arm_1,arm_1_mount_nut_1-1,fastener,0.45,215.7,194.5,-10.5,
+arms/arm_1,arm_1_mount_nut_1-1_nylon,fastener,0.01,215.7,194.5,-12.5,
+arms/arm_1,arm_1_mount_screw_11,fastener,2.43,194.5,215.7,3.3,
+arms/arm_1,arm_1_mount_nut_11,fastener,0.45,194.5,215.7,-10.5,
+arms/arm_1,arm_1_mount_nut_11_nylon,fastener,0.01,194.5,215.7,-12.5,
+arms/arm_1,arm_1_motor_screw_283_0,fastener,0.54,200.1,200.1,15.4,
+arms/arm_1,arm_1_motor_screw_267_0,fastener,0.54,188.8,188.8,15.4,
+arms/arm_1,arm_1_motor_screw_275_10,fastener,0.54,187.7,201.2,15.4,
+arms/arm_1,arm_1_motor_screw_275_-10,fastener,0.54,201.2,187.7,15.4,
+arms/arm_1,arm_1_end_cap,printed,2.84,202.4,202.4,0.0,
+arms/arm_1,arm_1_esc_pod,printed,8.02,115.6,115.6,-15.0,
+arms/arm_1,arm_1_loom_pdb_to_esc,wiring,0.94,85.4,85.4,-14.0,14 AWG pair in braided sleeve
+arms/arm_1,arm_1_loom_esc_to_motor,wiring,2.12,157.5,157.5,-12.5,3x 18 AWG in braided sleeve
+propulsion/motor_1,motor_1_base,motor,9.0,194.4,194.4,19.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_stator,motor,17.0,194.5,194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_windings,motor,9.5,194.5,194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_magnets,motor,6.0,194.5,194.5,32.0,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_bell,motor,19.0,194.5,194.5,37.9,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_shaft,motor,2.0,194.5,194.5,35.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_prop_collet_M5,motor,3.0,194.5,194.5,54.8,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_prop_nut_M5,motor,1.5,194.5,194.5,64.7,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_1,motor_1_leads_18AWG,motor,1.0,180.3,180.3,18.4,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/prop_1,prop_1_CCW_Gemfan1045,prop,15.7,194.5,194.5,58.1,"Gemfan 1045 glass-fibre nylon: 254 mm, 4.5 in pitch, 6 mm hub, 15.7 g (HobbyKing listing); airfoil and chord distribution modelled"
+arms/arm_1,arm_1_esc_shrink,esc,6.5,114.9,114.9,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_1,arm_1_esc_lead_red,esc,1.3,85.6,90.5,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_1,arm_1_esc_lead_black,esc,1.3,90.5,85.6,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_1,arm_1_esc_signal_lead,esc,0.4,86.6,86.6,-18.5,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_2,arm_2_tube_CF20x18,frame,22.83,-119.9,119.9,-0.0,3K roll-wrapped carbon tube 20/18 mm x 239 mm
+arms/arm_2,arm_2_clamp_upper,printed,14.34,-57.4,57.4,7.1,
+arms/arm_2,arm_2_clamp_lower,printed,14.34,-57.4,57.4,-7.1,
+arms/arm_2,arm_2_clamp_66_-13.5_screw,fastener,2.43,-37.1,56.2,0.3,
+arms/arm_2,arm_2_clamp_66_-13.5_nut,fastener,0.45,-37.1,56.2,-15.5,
+arms/arm_2,arm_2_clamp_66_-13.5_nut_nylon,fastener,0.01,-37.1,56.2,-17.5,
+arms/arm_2,arm_2_clamp_66_13.5_screw,fastener,2.43,-56.2,37.1,0.3,
+arms/arm_2,arm_2_clamp_66_13.5_nut,fastener,0.45,-56.2,37.1,-15.5,
+arms/arm_2,arm_2_clamp_66_13.5_nut_nylon,fastener,0.01,-56.2,37.1,-17.5,
+arms/arm_2,arm_2_clamp_86_-13.5_screw,fastener,2.43,-51.3,70.4,0.3,
+arms/arm_2,arm_2_clamp_86_-13.5_nut,fastener,0.45,-51.3,70.4,-15.5,
+arms/arm_2,arm_2_clamp_86_-13.5_nut_nylon,fastener,0.01,-51.3,70.4,-17.5,
+arms/arm_2,arm_2_clamp_86_13.5_screw,fastener,2.43,-70.4,51.3,0.3,
+arms/arm_2,arm_2_clamp_86_13.5_nut,fastener,0.45,-70.4,51.3,-15.5,
+arms/arm_2,arm_2_clamp_86_13.5_nut_nylon,fastener,0.01,-70.4,51.3,-17.5,
+arms/arm_2,arm_2_mount_saddle,printed,15.28,-194.5,194.5,6.9,
+arms/arm_2,arm_2_mount_cap,printed,15.0,-194.5,194.5,-6.8,
+arms/arm_2,arm_2_motor_plate,printed,11.43,-195.3,195.3,14.5,
+arms/arm_2,arm_2_mount_screw_-1-1,fastener,2.43,-173.2,194.5,3.3,
+arms/arm_2,arm_2_mount_nut_-1-1,fastener,0.45,-173.2,194.5,-10.5,
+arms/arm_2,arm_2_mount_nut_-1-1_nylon,fastener,0.01,-173.2,194.5,-12.5,
+arms/arm_2,arm_2_mount_screw_-11,fastener,2.43,-194.5,173.2,3.3,
+arms/arm_2,arm_2_mount_nut_-11,fastener,0.45,-194.5,173.2,-10.5,
+arms/arm_2,arm_2_mount_nut_-11_nylon,fastener,0.01,-194.5,173.2,-12.5,
+arms/arm_2,arm_2_mount_screw_1-1,fastener,2.43,-194.5,215.7,3.3,
+arms/arm_2,arm_2_mount_nut_1-1,fastener,0.45,-194.5,215.7,-10.5,
+arms/arm_2,arm_2_mount_nut_1-1_nylon,fastener,0.01,-194.5,215.7,-12.5,
+arms/arm_2,arm_2_mount_screw_11,fastener,2.43,-215.7,194.5,3.3,
+arms/arm_2,arm_2_mount_nut_11,fastener,0.45,-215.7,194.5,-10.5,
+arms/arm_2,arm_2_mount_nut_11_nylon,fastener,0.01,-215.7,194.5,-12.5,
+arms/arm_2,arm_2_motor_screw_283_0,fastener,0.54,-200.1,200.1,15.4,
+arms/arm_2,arm_2_motor_screw_267_0,fastener,0.54,-188.8,188.8,15.4,
+arms/arm_2,arm_2_motor_screw_275_10,fastener,0.54,-201.2,187.7,15.4,
+arms/arm_2,arm_2_motor_screw_275_-10,fastener,0.54,-187.7,201.2,15.4,
+arms/arm_2,arm_2_end_cap,printed,2.84,-202.4,202.4,0.0,
+arms/arm_2,arm_2_esc_pod,printed,8.02,-115.6,115.6,-15.0,
+arms/arm_2,arm_2_loom_pdb_to_esc,wiring,0.94,-85.4,85.4,-14.0,14 AWG pair in braided sleeve
+arms/arm_2,arm_2_loom_esc_to_motor,wiring,2.12,-157.5,157.5,-12.5,3x 18 AWG in braided sleeve
+propulsion/motor_2,motor_2_base,motor,9.0,-194.4,194.4,19.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_stator,motor,17.0,-194.5,194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_windings,motor,9.5,-194.5,194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_magnets,motor,6.0,-194.5,194.5,32.0,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_bell,motor,19.0,-194.5,194.5,37.9,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_shaft,motor,2.0,-194.5,194.5,35.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_prop_collet_M5,motor,3.0,-194.5,194.5,54.8,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_prop_nut_M5,motor,1.5,-194.5,194.5,64.7,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_2,motor_2_leads_18AWG,motor,1.0,-180.3,180.3,18.4,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/prop_2,prop_2_CW_Gemfan1045,prop,15.7,-194.5,194.5,58.1,"Gemfan 1045 glass-fibre nylon: 254 mm, 4.5 in pitch, 6 mm hub, 15.7 g (HobbyKing listing); airfoil and chord distribution modelled"
+arms/arm_2,arm_2_esc_shrink,esc,6.5,-114.9,114.9,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_2,arm_2_esc_lead_red,esc,1.3,-90.5,85.6,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_2,arm_2_esc_lead_black,esc,1.3,-85.6,90.5,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_2,arm_2_esc_signal_lead,esc,0.4,-86.6,86.6,-18.5,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_3,arm_3_tube_CF20x18,frame,22.83,-119.9,-119.9,-0.0,3K roll-wrapped carbon tube 20/18 mm x 239 mm
+arms/arm_3,arm_3_clamp_upper,printed,14.34,-57.4,-57.4,7.1,
+arms/arm_3,arm_3_clamp_lower,printed,14.34,-57.4,-57.4,-7.1,
+arms/arm_3,arm_3_clamp_66_-13.5_screw,fastener,2.43,-56.2,-37.1,0.3,
+arms/arm_3,arm_3_clamp_66_-13.5_nut,fastener,0.45,-56.2,-37.1,-15.5,
+arms/arm_3,arm_3_clamp_66_-13.5_nut_nylon,fastener,0.01,-56.2,-37.1,-17.5,
+arms/arm_3,arm_3_clamp_66_13.5_screw,fastener,2.43,-37.1,-56.2,0.3,
+arms/arm_3,arm_3_clamp_66_13.5_nut,fastener,0.45,-37.1,-56.2,-15.5,
+arms/arm_3,arm_3_clamp_66_13.5_nut_nylon,fastener,0.01,-37.1,-56.2,-17.5,
+arms/arm_3,arm_3_clamp_86_-13.5_screw,fastener,2.43,-70.4,-51.3,0.3,
+arms/arm_3,arm_3_clamp_86_-13.5_nut,fastener,0.45,-70.4,-51.3,-15.5,
+arms/arm_3,arm_3_clamp_86_-13.5_nut_nylon,fastener,0.01,-70.4,-51.3,-17.5,
+arms/arm_3,arm_3_clamp_86_13.5_screw,fastener,2.43,-51.3,-70.4,0.3,
+arms/arm_3,arm_3_clamp_86_13.5_nut,fastener,0.45,-51.3,-70.4,-15.5,
+arms/arm_3,arm_3_clamp_86_13.5_nut_nylon,fastener,0.01,-51.3,-70.4,-17.5,
+arms/arm_3,arm_3_mount_saddle,printed,15.28,-194.5,-194.5,6.9,
+arms/arm_3,arm_3_mount_cap,printed,15.0,-194.5,-194.5,-6.8,
+arms/arm_3,arm_3_motor_plate,printed,11.43,-195.3,-195.3,14.5,
+arms/arm_3,arm_3_mount_screw_-1-1,fastener,2.43,-194.5,-173.2,3.3,
+arms/arm_3,arm_3_mount_nut_-1-1,fastener,0.45,-194.5,-173.2,-10.5,
+arms/arm_3,arm_3_mount_nut_-1-1_nylon,fastener,0.01,-194.5,-173.2,-12.5,
+arms/arm_3,arm_3_mount_screw_-11,fastener,2.43,-173.2,-194.5,3.3,
+arms/arm_3,arm_3_mount_nut_-11,fastener,0.45,-173.2,-194.5,-10.5,
+arms/arm_3,arm_3_mount_nut_-11_nylon,fastener,0.01,-173.2,-194.5,-12.5,
+arms/arm_3,arm_3_mount_screw_1-1,fastener,2.43,-215.7,-194.5,3.3,
+arms/arm_3,arm_3_mount_nut_1-1,fastener,0.45,-215.7,-194.5,-10.5,
+arms/arm_3,arm_3_mount_nut_1-1_nylon,fastener,0.01,-215.7,-194.5,-12.5,
+arms/arm_3,arm_3_mount_screw_11,fastener,2.43,-194.5,-215.7,3.3,
+arms/arm_3,arm_3_mount_nut_11,fastener,0.45,-194.5,-215.7,-10.5,
+arms/arm_3,arm_3_mount_nut_11_nylon,fastener,0.01,-194.5,-215.7,-12.5,
+arms/arm_3,arm_3_motor_screw_283_0,fastener,0.54,-200.1,-200.1,15.4,
+arms/arm_3,arm_3_motor_screw_267_0,fastener,0.54,-188.8,-188.8,15.4,
+arms/arm_3,arm_3_motor_screw_275_10,fastener,0.54,-187.7,-201.2,15.4,
+arms/arm_3,arm_3_motor_screw_275_-10,fastener,0.54,-201.2,-187.7,15.4,
+arms/arm_3,arm_3_end_cap,printed,2.84,-202.4,-202.4,0.0,
+arms/arm_3,arm_3_esc_pod,printed,8.02,-115.6,-115.6,-15.0,
+arms/arm_3,arm_3_loom_pdb_to_esc,wiring,0.94,-85.4,-85.4,-14.0,14 AWG pair in braided sleeve
+arms/arm_3,arm_3_loom_esc_to_motor,wiring,2.12,-157.5,-157.5,-12.5,3x 18 AWG in braided sleeve
+propulsion/motor_3,motor_3_base,motor,9.0,-194.4,-194.4,19.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_stator,motor,17.0,-194.5,-194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_windings,motor,9.5,-194.5,-194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_magnets,motor,6.0,-194.5,-194.5,32.0,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_bell,motor,19.0,-194.5,-194.5,37.9,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_shaft,motor,2.0,-194.5,-194.5,35.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_prop_collet_M5,motor,3.0,-194.5,-194.5,54.8,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_prop_nut_M5,motor,1.5,-194.5,-194.5,64.7,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_3,motor_3_leads_18AWG,motor,1.0,-180.3,-180.3,18.4,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/prop_3,prop_3_CCW_Gemfan1045,prop,15.7,-194.5,-194.5,58.1,"Gemfan 1045 glass-fibre nylon: 254 mm, 4.5 in pitch, 6 mm hub, 15.7 g (HobbyKing listing); airfoil and chord distribution modelled"
+arms/arm_3,arm_3_esc_shrink,esc,6.5,-114.9,-114.9,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_3,arm_3_esc_lead_red,esc,1.3,-85.6,-90.5,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_3,arm_3_esc_lead_black,esc,1.3,-90.5,-85.6,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_3,arm_3_esc_signal_lead,esc,0.4,-86.6,-86.6,-18.5,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_4,arm_4_tube_CF20x18,frame,22.83,119.9,-119.9,-0.0,3K roll-wrapped carbon tube 20/18 mm x 239 mm
+arms/arm_4,arm_4_clamp_upper,printed,14.34,57.4,-57.4,7.1,
+arms/arm_4,arm_4_clamp_lower,printed,14.34,57.4,-57.4,-7.1,
+arms/arm_4,arm_4_clamp_66_-13.5_screw,fastener,2.43,37.1,-56.2,0.3,
+arms/arm_4,arm_4_clamp_66_-13.5_nut,fastener,0.45,37.1,-56.2,-15.5,
+arms/arm_4,arm_4_clamp_66_-13.5_nut_nylon,fastener,0.01,37.1,-56.2,-17.5,
+arms/arm_4,arm_4_clamp_66_13.5_screw,fastener,2.43,56.2,-37.1,0.3,
+arms/arm_4,arm_4_clamp_66_13.5_nut,fastener,0.45,56.2,-37.1,-15.5,
+arms/arm_4,arm_4_clamp_66_13.5_nut_nylon,fastener,0.01,56.2,-37.1,-17.5,
+arms/arm_4,arm_4_clamp_86_-13.5_screw,fastener,2.43,51.3,-70.4,0.3,
+arms/arm_4,arm_4_clamp_86_-13.5_nut,fastener,0.45,51.3,-70.4,-15.5,
+arms/arm_4,arm_4_clamp_86_-13.5_nut_nylon,fastener,0.01,51.3,-70.4,-17.5,
+arms/arm_4,arm_4_clamp_86_13.5_screw,fastener,2.43,70.4,-51.3,0.3,
+arms/arm_4,arm_4_clamp_86_13.5_nut,fastener,0.45,70.4,-51.3,-15.5,
+arms/arm_4,arm_4_clamp_86_13.5_nut_nylon,fastener,0.01,70.4,-51.3,-17.5,
+arms/arm_4,arm_4_mount_saddle,printed,15.28,194.5,-194.5,6.9,
+arms/arm_4,arm_4_mount_cap,printed,15.0,194.5,-194.5,-6.8,
+arms/arm_4,arm_4_motor_plate,printed,11.43,195.3,-195.3,14.5,
+arms/arm_4,arm_4_mount_screw_-1-1,fastener,2.43,173.2,-194.5,3.3,
+arms/arm_4,arm_4_mount_nut_-1-1,fastener,0.45,173.2,-194.5,-10.5,
+arms/arm_4,arm_4_mount_nut_-1-1_nylon,fastener,0.01,173.2,-194.5,-12.5,
+arms/arm_4,arm_4_mount_screw_-11,fastener,2.43,194.5,-173.2,3.3,
+arms/arm_4,arm_4_mount_nut_-11,fastener,0.45,194.5,-173.2,-10.5,
+arms/arm_4,arm_4_mount_nut_-11_nylon,fastener,0.01,194.5,-173.2,-12.5,
+arms/arm_4,arm_4_mount_screw_1-1,fastener,2.43,194.5,-215.7,3.3,
+arms/arm_4,arm_4_mount_nut_1-1,fastener,0.45,194.5,-215.7,-10.5,
+arms/arm_4,arm_4_mount_nut_1-1_nylon,fastener,0.01,194.5,-215.7,-12.5,
+arms/arm_4,arm_4_mount_screw_11,fastener,2.43,215.7,-194.5,3.3,
+arms/arm_4,arm_4_mount_nut_11,fastener,0.45,215.7,-194.5,-10.5,
+arms/arm_4,arm_4_mount_nut_11_nylon,fastener,0.01,215.7,-194.5,-12.5,
+arms/arm_4,arm_4_motor_screw_283_0,fastener,0.54,200.1,-200.1,15.4,
+arms/arm_4,arm_4_motor_screw_267_0,fastener,0.54,188.8,-188.8,15.4,
+arms/arm_4,arm_4_motor_screw_275_10,fastener,0.54,201.2,-187.7,15.4,
+arms/arm_4,arm_4_motor_screw_275_-10,fastener,0.54,187.7,-201.2,15.4,
+arms/arm_4,arm_4_end_cap,printed,2.84,202.4,-202.4,0.0,
+arms/arm_4,arm_4_esc_pod,printed,8.02,115.6,-115.6,-15.0,
+arms/arm_4,arm_4_loom_pdb_to_esc,wiring,0.94,85.4,-85.4,-14.0,14 AWG pair in braided sleeve
+arms/arm_4,arm_4_loom_esc_to_motor,wiring,2.12,157.5,-157.5,-12.5,3x 18 AWG in braided sleeve
+propulsion/motor_4,motor_4_base,motor,9.0,194.4,-194.4,19.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_stator,motor,17.0,194.5,-194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_windings,motor,9.5,194.5,-194.5,31.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_magnets,motor,6.0,194.5,-194.5,32.0,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_bell,motor,19.0,194.5,-194.5,37.9,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_shaft,motor,2.0,194.5,-194.5,35.5,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_prop_collet_M5,motor,3.0,194.5,-194.5,54.8,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_prop_nut_M5,motor,1.5,194.5,-194.5,64.7,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/motor_4,motor_4_leads_18AWG,motor,1.0,180.3,-180.3,18.4,"SunnySky X2216 III KV880 short shaft: stator 22x16, bell 27.7 mm, 34 mm body, 3.175 mm shaft, 67.5 g (readymaderc / buddyrc listings); M3 16x19 mm base pattern (standard 22-series)"
+propulsion/prop_4,prop_4_CW_Gemfan1045,prop,15.7,194.5,-194.5,58.1,"Gemfan 1045 glass-fibre nylon: 254 mm, 4.5 in pitch, 6 mm hub, 15.7 g (HobbyKing listing); airfoil and chord distribution modelled"
+arms/arm_4,arm_4_esc_shrink,esc,6.5,114.9,-114.9,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_4,arm_4_esc_lead_red,esc,1.3,90.5,-85.6,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_4,arm_4_esc_lead_black,esc,1.3,85.6,-90.5,-19.7,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+arms/arm_4,arm_4_esc_signal_lead,esc,0.4,86.6,-86.6,-18.5,"FVT LittleBee-Spring 30A BLHeli_S: 35 x 17 x 4 mm, 9-10 g with leads (ProgressiveRC, Zbotic)"
+covers/skirts,skirt_1,printed,2.35,31.7,96.1,1.3,
+covers/skirts,skirt_2,printed,2.35,-32.6,95.7,1.3,
+covers/skirts,skirt_3,printed,2.35,-96.1,31.7,1.3,
+covers/skirts,skirt_4,printed,2.35,-95.7,-32.6,1.3,
+covers/skirts,skirt_5,printed,2.35,-31.7,-96.1,1.3,
+covers/skirts,skirt_6,printed,2.35,32.6,-95.7,1.3,
+covers/skirts,skirt_7,printed,2.35,96.1,-31.7,1.3,
+covers/skirts,skirt_8,printed,2.35,95.7,32.6,1.3,
+covers/canopy,canopy_shell,printed,90.01,-3.5,-0.0,43.9,
+covers/canopy,nose_window_PC,cut,3.01,85.7,-0.0,36.0,"1.5 mm polycarbonate, laser cut"
+covers/canopy,top_window_PC,cut,1.94,10.0,-0.0,71.3,1.2 mm polycarbonate
+covers/canopy,canopy_front_catch,printed,3.89,81.4,-0.0,17.3,
+covers/canopy,catch_-14_screw,fastener,1.37,82.2,-14.5,16.3,
+covers/canopy,catch_-14_nut,fastener,0.45,82.2,-14.5,10.5,
+covers/canopy,catch_-14_nut_nylon,fastener,0.01,82.2,-14.5,8.5,
+covers/canopy,catch_14_screw,fastener,1.37,82.2,14.5,16.3,
+covers/canopy,catch_14_nut,fastener,0.45,82.2,14.5,10.5,
+covers/canopy,catch_14_nut_nylon,fastener,0.01,82.2,14.5,8.5,
+covers/canopy,quarter_turn_stud_L,printed,1.12,-80.0,11.7,16.7,
+covers/canopy,quarter_turn_receptacle_L,printed,1.82,-80.0,11.7,8.5,
+covers/canopy,quarter_turn_stud_R,printed,1.12,-80.0,-11.7,16.7,
+covers/canopy,quarter_turn_receptacle_R,printed,1.82,-80.0,-11.7,8.5,
+power/battery,battery_tray,printed,33.61,-0.0,2.4,16.1,
+power/battery,battery_rubber_pad,bought,9.44,-0.0,0.0,17.8,1.5 mm anti-slip silicone sheet
+power/battery,tray_screw_-20_-55,fastener,0.65,-20.0,-55.0,12.6,
+power/battery,tray_nut_-20_-55,fastener,0.45,-20.0,-55.0,10.5,
+power/battery,tray_nut_-20_-55_nylon,fastener,0.01,-20.0,-55.0,8.5,
+power/battery,tray_screw_-20_55,fastener,0.65,-20.0,55.0,12.6,
+power/battery,tray_nut_-20_55,fastener,0.45,-20.0,55.0,10.5,
+power/battery,tray_nut_-20_55_nylon,fastener,0.01,-20.0,55.0,8.5,
+power/battery,tray_screw_20_-55,fastener,0.65,20.0,-55.0,12.6,
+power/battery,tray_nut_20_-55,fastener,0.45,20.0,-55.0,10.5,
+power/battery,tray_nut_20_-55_nylon,fastener,0.01,20.0,-55.0,8.5,
+power/battery,tray_screw_20_55,fastener,0.65,20.0,55.0,12.6,
+power/battery,tray_nut_20_55,fastener,0.45,20.0,55.0,10.5,
+power/battery,tray_nut_20_55_nylon,fastener,0.01,20.0,55.0,8.5,
+power/battery,battery_cells_wrap,battery,380.0,0.0,0.0,35.0,"Gens Ace 4S 5200 mAh 50C: 132 x 46 x 33 mm, 420 g (sheet note)"
+power/battery,battery_label,battery,0.0,0.0,0.0,35.0,"Gens Ace 4S 5200 mAh 50C: 132 x 46 x 33 mm, 420 g (sheet note)"
+power/battery,battery_lead_red_12AWG,battery,12.0,3.5,-76.1,20.9,"Gens Ace 4S 5200 mAh 50C: 132 x 46 x 33 mm, 420 g (sheet note)"
+power/battery,battery_lead_black_12AWG,battery,12.0,-3.5,-76.1,20.9,"Gens Ace 4S 5200 mAh 50C: 132 x 46 x 33 mm, 420 g (sheet note)"
+power/battery,battery_xt60_plug,battery,6.0,0.0,-57.5,0.0,"Gens Ace 4S 5200 mAh 50C: 132 x 46 x 33 mm, 420 g (sheet note)"
+power/battery,battery_balance_lead,battery,3.0,-14.0,-66.5,47.6,"Gens Ace 4S 5200 mAh 50C: 132 x 46 x 33 mm, 420 g (sheet note)"
+power/battery,battery_jst_xh_5p,battery,1.0,-14.0,-53.0,55.0,"Gens Ace 4S 5200 mAh 50C: 132 x 46 x 33 mm, 420 g (sheet note)"
+power/battery,battery_strap_-35,bought,5.31,0.0,-35.0,33.0,20 mm hook-and-loop strap with rubber grip
+power/battery,battery_strap_35,bought,5.31,0.0,35.0,33.0,20 mm hook-and-loop strap with rubber grip
+power/wiring,xt60_female_pigtail_plug,wiring,6.0,-0.0,-42.0,0.0,
+power/wiring,main_lead_12AWG_pair,wiring,14.0,-19.0,-29.0,-4.0,
+avionics/stack,standoff_pdb_-15.25_-15.25,fastener,0.05,-15.2,-15.2,-10.5,
+avionics/stack,standoff_fc_-15.25_-15.25,fastener,0.1,-15.2,-15.2,-4.4,
+avionics/stack,grommet_-15.25_-15.25,fastener,0.15,-15.2,-15.2,1.6,
+avionics/stack,stack_screw_-15.25_-15.25,fastener,1.87,-15.2,-15.2,-3.3,
+avionics/stack,stack_nut_-15.25_-15.25,fastener,0.45,-15.2,-15.2,-15.5,
+avionics/stack,stack_nut_-15.25_-15.25_nylon,fastener,0.01,-15.2,-15.2,-17.5,
+avionics/stack,standoff_pdb_-15.25_15.25,fastener,0.05,-15.2,15.2,-10.5,
+avionics/stack,standoff_fc_-15.25_15.25,fastener,0.1,-15.2,15.2,-4.4,
+avionics/stack,grommet_-15.25_15.25,fastener,0.15,-15.2,15.2,1.6,
+avionics/stack,stack_screw_-15.25_15.25,fastener,1.87,-15.2,15.2,-3.3,
+avionics/stack,stack_nut_-15.25_15.25,fastener,0.45,-15.2,15.2,-15.5,
+avionics/stack,stack_nut_-15.25_15.25_nylon,fastener,0.01,-15.2,15.2,-17.5,
+avionics/stack,standoff_pdb_15.25_-15.25,fastener,0.05,15.2,-15.2,-10.5,
+avionics/stack,standoff_fc_15.25_-15.25,fastener,0.1,15.2,-15.2,-4.4,
+avionics/stack,grommet_15.25_-15.25,fastener,0.15,15.2,-15.2,1.6,
+avionics/stack,stack_screw_15.25_-15.25,fastener,1.87,15.2,-15.2,-3.3,
+avionics/stack,stack_nut_15.25_-15.25,fastener,0.45,15.2,-15.2,-15.5,
+avionics/stack,stack_nut_15.25_-15.25_nylon,fastener,0.01,15.2,-15.2,-17.5,
+avionics/stack,standoff_pdb_15.25_15.25,fastener,0.05,15.2,15.2,-10.5,
+avionics/stack,standoff_fc_15.25_15.25,fastener,0.1,15.2,15.2,-4.4,
+avionics/stack,grommet_15.25_15.25,fastener,0.15,15.2,15.2,1.6,
+avionics/stack,stack_screw_15.25_15.25,fastener,1.87,15.2,15.2,-3.3,
+avionics/stack,stack_nut_15.25_15.25,fastener,0.45,15.2,15.2,-15.5,
+avionics/stack,stack_nut_15.25_15.25_nylon,fastener,0.01,15.2,15.2,-17.5,
+avionics/stack,pdb_pcb,power,22.0,-0.0,0.0,-8.2,4-way power distribution board
+avionics/stack,pdb_pads,power,3.0,0.0,-4.1,-7.2,4-way power distribution board
+avionics/stack,fc_pcb,avionics,5.0,-0.0,0.0,1.2,"MicoAir743 V2: 36 x 36 x 8 mm, 30.5 mm pattern, phi 4 mm holes, 10 g (MicoAir manual)"
+avionics/stack,fc_mcu_ics,avionics,3.0,-3.7,1.6,1.9,"MicoAir743 V2: 36 x 36 x 8 mm, 30.5 mm pattern, phi 4 mm holes, 10 g (MicoAir manual)"
+avionics/stack,fc_connectors_GH,avionics,1.5,2.4,0.0,4.2,"MicoAir743 V2: 36 x 36 x 8 mm, 30.5 mm pattern, phi 4 mm holes, 10 g (MicoAir manual)"
+avionics/stack,fc_baro_foam,avionics,0.2,-9.0,-9.0,3.5,"MicoAir743 V2: 36 x 36 x 8 mm, 30.5 mm pattern, phi 4 mm holes, 10 g (MicoAir manual)"
+avionics/stack,fc_arrow_silk,avionics,0.0,6.0,0.0,2.1,"MicoAir743 V2: 36 x 36 x 8 mm, 30.5 mm pattern, phi 4 mm holes, 10 g (MicoAir manual)"
+avionics/power,hall_sensor_200A_pcb,power,9.0,-52.0,-0.0,-11.2,200 A Hall current sensor (Taobao 39.20)
+avionics/power,hall_sensor_200A_hall_core,power,8.0,-56.0,-0.0,-5.9,200 A Hall current sensor (Taobao 39.20)
+avionics/power,hall_sensor_200A_parts,power,3.0,-40.0,-2.6,-8.6,200 A Hall current sensor (Taobao 39.20)
+avionics/power,ubec_shrink,power,9.0,48.0,0.0,-8.0,5 V / 3 A UBEC
+avionics/radio,rx_elrs_pcb,avionics,0.3,-0.0,82.0,14.5,"BETAFPV ELRS Lite 2.4G flat antenna: 11 x 10 x 3 mm, 0.46 g (BETAFPV)"
+avionics/radio,rx_elrs_rf_ics,avionics,0.16,-0.6,82.0,15.5,"BETAFPV ELRS Lite 2.4G flat antenna: 11 x 10 x 3 mm, 0.46 g (BETAFPV)"
+sensors/nose,nose_bracket,printed,10.55,59.5,-1.9,20.5,
+sensors/nose,nose_bracket_-22_screw,fastener,1.04,56.0,-10.0,15.0,
+sensors/nose,nose_bracket_-22_nut,fastener,0.45,56.0,-10.0,10.5,
+sensors/nose,nose_bracket_-22_nut_nylon,fastener,0.01,56.0,-10.0,8.5,
+sensors/nose,nose_bracket_22_screw,fastener,1.04,56.0,10.0,15.0,
+sensors/nose,nose_bracket_22_nut,fastener,0.45,56.0,10.0,10.5,
+sensors/nose,nose_bracket_22_nut_nylon,fastener,0.01,56.0,10.0,8.5,
+sensors/nose,lidar_forward_TF-Luna_housing,sensor,3.8,73.0,-10.0,35.0,"Benewake TF-Luna: 35 x 21.25 x 12.5 mm, <5 g (A05 datasheet)"
+sensors/nose,lidar_forward_TF-Luna_lenses,sensor,0.6,78.6,-12.3,36.0,"Benewake TF-Luna: 35 x 21.25 x 12.5 mm, <5 g (A05 datasheet)"
+sensors/nose,lidar_forward_TF-Luna_connector,sensor,0.4,65.5,-10.0,31.0,"Benewake TF-Luna: 35 x 21.25 x 12.5 mm, <5 g (A05 datasheet)"
+sensors/nose,camera_XIAO_boards,sensor,3.2,68.6,19.0,35.0,Seeed XIAO ESP32S3 Sense: 21 x 17.8 x 15 mm (Seeed wiki)
+sensors/nose,camera_XIAO_rf_shield,sensor,1.2,68.7,19.0,40.4,Seeed XIAO ESP32S3 Sense: 21 x 17.8 x 15 mm (Seeed wiki)
+sensors/nose,camera_XIAO_headers,sensor,0.6,68.3,19.0,34.0,Seeed XIAO ESP32S3 Sense: 21 x 17.8 x 15 mm (Seeed wiki)
+sensors/nose,camera_XIAO_camera_OV5640,sensor,1.0,74.8,19.0,31.3,Seeed XIAO ESP32S3 Sense: 21 x 17.8 x 15 mm (Seeed wiki)
+sensors/top,up_lidar_cradle,printed,5.3,9.8,0.0,60.4,
+sensors/top,lidar_up_TF-Luna_housing,sensor,3.8,10.0,-0.0,63.3,"Benewake TF-Luna: 35 x 21.25 x 12.5 mm, <5 g (A05 datasheet)"
+sensors/top,lidar_up_TF-Luna_lenses,sensor,0.6,9.0,-2.3,69.0,"Benewake TF-Luna: 35 x 21.25 x 12.5 mm, <5 g (A05 datasheet)"
+sensors/top,lidar_up_TF-Luna_connector,sensor,0.4,14.0,-0.0,55.9,"Benewake TF-Luna: 35 x 21.25 x 12.5 mm, <5 g (A05 datasheet)"
+sensors/side,tof_pod_L,printed,3.93,0.0,99.2,-24.8,
+sensors/side,tof_L_VL53L1X_pcb,sensor,1.2,0.0,101.2,-25.9,VL53L1X breakout 13 x 18 mm (Pololu-size carrier)
+sensors/side,tof_L_VL53L1X_sensor,sensor,0.1,0.0,102.5,-24.0,VL53L1X breakout 13 x 18 mm (Pololu-size carrier)
+sensors/side,tof_pod_R,printed,3.93,0.0,-99.2,-24.8,
+sensors/side,tof_R_VL53L1X_pcb,sensor,1.2,-0.0,-101.2,-25.9,VL53L1X breakout 13 x 18 mm (Pololu-size carrier)
+sensors/side,tof_R_VL53L1X_sensor,sensor,0.1,0.0,-102.5,-24.0,VL53L1X breakout 13 x 18 mm (Pololu-size carrier)
+sensors/bottom,flow_pod,printed,15.17,0.0,55.0,-23.6,
+sensors/bottom,flow_MTF-01P_housing,sensor,7.4,-0.0,55.0,-25.6,"MicoAir MTF-01P: 33.2 x 20.8 x 16.8 mm, 8 g, mount 24.3 x 12 phi 2.5 (rotorama)"
+sensors/bottom,flow_MTF-01P_optics,sensor,0.6,-0.0,53.8,-34.7,"MicoAir MTF-01P: 33.2 x 20.8 x 16.8 mm, 8 g, mount 24.3 x 12 phi 2.5 (rotorama)"
+sensors/bottom,flow_screw_43,fastener,0.76,-0.0,42.9,-12.0,
+sensors/bottom,flow_screw_67,fastener,0.76,0.0,67.2,-12.0,
+avionics/gps,gps_mast_folding_base,printed,9.93,-56.0,-0.0,22.4,
+avionics/gps,gps_base_-10_screw,fastener,1.37,-66.0,-0.0,19.3,
+avionics/gps,gps_base_-10_nut,fastener,0.45,-66.0,-0.0,10.5,
+avionics/gps,gps_base_-10_nut_nylon,fastener,0.01,-66.0,-0.0,8.5,
+avionics/gps,gps_base_10_screw,fastener,1.37,-46.0,-0.0,19.3,
+avionics/gps,gps_base_10_nut,fastener,0.45,-46.0,-0.0,10.5,
+avionics/gps,gps_base_10_nut_nylon,fastener,0.01,-46.0,-0.0,8.5,
+avionics/gps,gps_mast_CF10x8,frame,6.79,-56.0,-0.0,95.0,"10/8 mm carbon tube, 150 mm"
+avionics/gps,gps_dome_cover,printed,11.91,-56.0,-0.0,177.4,
+avionics/gps,gps_HFK-C1_pcb,avionics,2.5,-56.0,0.0,177.1,HFK-C1 u-blox M10 + IST8310: 20 x 20 x 8 mm (sheet note)
+avionics/gps,gps_HFK-C1_patch,avionics,5.0,-56.0,-0.0,179.7,HFK-C1 u-blox M10 + IST8310: 20 x 20 x 8 mm (sheet note)
+avionics/gps,gps_HFK-C1_connector,avionics,0.5,-56.0,-6.0,175.0,HFK-C1 u-blox M10 + IST8310: 20 x 20 x 8 mm (sheet note)
+payload/winch,winch_housing,printed,26.66,0.0,-0.0,-26.1,
+payload/winch,winch_screw_-26_-17,fastener,0.93,-26.0,-17.0,-13.2,
+payload/winch,winch_insert_-26_-17,fastener,0.41,-26.0,-17.0,-17.0,
+payload/winch,winch_screw_-26_17,fastener,0.93,-26.0,17.0,-13.2,
+payload/winch,winch_insert_-26_17,fastener,0.41,-26.0,17.0,-17.0,
+payload/winch,winch_screw_26_-17,fastener,0.93,26.0,-17.0,-13.2,
+payload/winch,winch_insert_26_-17,fastener,0.41,26.0,-17.0,-17.0,
+payload/winch,winch_screw_26_17,fastener,0.93,26.0,17.0,-13.2,
+payload/winch,winch_insert_26_17,fastener,0.41,26.0,17.0,-17.0,
+payload/winch,winch_N20_can,payload,6.0,-23.5,-0.0,-30.5,N20 gear motor (batch 2)
+payload/winch,winch_N20_gearbox,payload,3.5,-11.5,0.0,-30.5,N20 gear motor (batch 2)
+payload/winch,winch_N20_shaft,payload,0.5,-2.0,-0.0,-30.5,N20 gear motor (batch 2)
+payload/winch,winch_spool,printed,7.61,6.1,-0.0,-30.5,
+payload/winch,winch_TB6612_pcb,payload,2.0,10.0,18.2,-30.5,TB6612 driver (batch 2)
+payload/winch,winch_TB6612_ic,payload,0.3,10.0,16.8,-30.5,TB6612 driver (batch 2)
+payload/winch,line_hook_docked,payload,6.0,-0.0,0.0,-62.5,"swivel snap hook on PE line, docked in the funnel"
+payload/rod_rail_EMPTY,rod_rail_with_empty_guides,printed,43.48,-0.0,-40.0,-26.5,
+payload/rod_rail_EMPTY,rail_screw_-20,fastener,0.93,-20.0,-40.0,-13.2,
+payload/rod_rail_EMPTY,rail_insert_-20,fastener,0.41,-20.0,-40.0,-17.0,
+payload/rod_rail_EMPTY,rail_screw_0,fastener,0.93,-0.0,-40.0,-13.2,
+payload/rod_rail_EMPTY,rail_insert_0,fastener,0.41,0.0,-40.0,-17.0,
+payload/rod_rail_EMPTY,rail_screw_20,fastener,0.93,20.0,-40.0,-13.2,
+payload/rod_rail_EMPTY,rail_insert_20,fastener,0.41,20.0,-40.0,-17.0,
+landing_gear,gear_socket_1,printed,27.22,33.0,80.7,-30.5,
+landing_gear,gear_socket_1_screw_-9_-9,fastener,0.93,21.0,69.0,-13.2,
+landing_gear,gear_socket_1_insert_-9_-9,fastener,0.41,21.0,69.0,-17.0,
+landing_gear,gear_socket_1_screw_-9_9,fastener,0.93,21.0,87.0,-13.2,
+landing_gear,gear_socket_1_insert_-9_9,fastener,0.41,21.0,87.0,-17.0,
+landing_gear,gear_socket_1_screw_9_-9,fastener,0.93,39.0,69.0,-13.2,
+landing_gear,gear_socket_1_insert_9_-9,fastener,0.41,39.0,69.0,-17.0,
+landing_gear,gear_socket_1_screw_9_9,fastener,0.93,39.0,87.0,-13.2,
+landing_gear,gear_socket_1_insert_9_9,fastener,0.41,39.0,87.0,-17.0,
+landing_gear,gear_leg_1_CF12x10,frame,12.86,70.6,114.6,-133.8,12/10 mm carbon tube
+landing_gear,gear_tjoint_1,printed,10.38,108.6,148.5,-241.0,
+landing_gear,gear_socket_2,printed,27.22,33.0,-80.7,-30.5,
+landing_gear,gear_socket_2_screw_-9_-9,fastener,0.93,21.0,-87.0,-13.2,
+landing_gear,gear_socket_2_insert_-9_-9,fastener,0.41,21.0,-87.0,-17.0,
+landing_gear,gear_socket_2_screw_-9_9,fastener,0.93,21.0,-69.0,-13.2,
+landing_gear,gear_socket_2_insert_-9_9,fastener,0.41,21.0,-69.0,-17.0,
+landing_gear,gear_socket_2_screw_9_-9,fastener,0.93,39.0,-87.0,-13.2,
+landing_gear,gear_socket_2_insert_9_-9,fastener,0.41,39.0,-87.0,-17.0,
+landing_gear,gear_socket_2_screw_9_9,fastener,0.93,39.0,-69.0,-13.2,
+landing_gear,gear_socket_2_insert_9_9,fastener,0.41,39.0,-69.0,-17.0,
+landing_gear,gear_leg_2_CF12x10,frame,12.86,70.6,-114.6,-133.8,12/10 mm carbon tube
+landing_gear,gear_tjoint_2,printed,10.38,108.6,-148.5,-241.0,
+landing_gear,gear_socket_3,printed,27.22,-33.0,80.7,-30.5,
+landing_gear,gear_socket_3_screw_-9_-9,fastener,0.93,-39.0,69.0,-13.2,
+landing_gear,gear_socket_3_insert_-9_-9,fastener,0.41,-39.0,69.0,-17.0,
+landing_gear,gear_socket_3_screw_-9_9,fastener,0.93,-39.0,87.0,-13.2,
+landing_gear,gear_socket_3_insert_-9_9,fastener,0.41,-39.0,87.0,-17.0,
+landing_gear,gear_socket_3_screw_9_-9,fastener,0.93,-21.0,69.0,-13.2,
+landing_gear,gear_socket_3_insert_9_-9,fastener,0.41,-21.0,69.0,-17.0,
+landing_gear,gear_socket_3_screw_9_9,fastener,0.93,-21.0,87.0,-13.2,
+landing_gear,gear_socket_3_insert_9_9,fastener,0.41,-21.0,87.0,-17.0,
+landing_gear,gear_leg_3_CF12x10,frame,12.86,-70.6,114.6,-133.8,12/10 mm carbon tube
+landing_gear,gear_tjoint_3,printed,10.38,-108.6,148.5,-241.0,
+landing_gear,gear_socket_4,printed,27.22,-33.0,-80.7,-30.5,
+landing_gear,gear_socket_4_screw_-9_-9,fastener,0.93,-39.0,-87.0,-13.2,
+landing_gear,gear_socket_4_insert_-9_-9,fastener,0.41,-39.0,-87.0,-17.0,
+landing_gear,gear_socket_4_screw_-9_9,fastener,0.93,-39.0,-69.0,-13.2,
+landing_gear,gear_socket_4_insert_-9_9,fastener,0.41,-39.0,-69.0,-17.0,
+landing_gear,gear_socket_4_screw_9_-9,fastener,0.93,-21.0,-87.0,-13.2,
+landing_gear,gear_socket_4_insert_9_-9,fastener,0.41,-21.0,-87.0,-17.0,
+landing_gear,gear_socket_4_screw_9_9,fastener,0.93,-21.0,-69.0,-13.2,
+landing_gear,gear_socket_4_insert_9_9,fastener,0.41,-21.0,-69.0,-17.0,
+landing_gear,gear_leg_4_CF12x10,frame,12.86,-70.6,-114.6,-133.8,12/10 mm carbon tube
+landing_gear,gear_tjoint_4,printed,10.39,-108.6,-148.5,-241.0,
+landing_gear,skid_L_CF12x10,frame,22.12,0.0,150.0,-246.0,12/10 mm carbon tube
+landing_gear,skid_cap_1_1,printed,1.73,201.0,150.0,-246.0,
+landing_gear,skid_cap_1_-1,printed,1.73,-201.0,150.0,-246.0,
+landing_gear,brace_clip_L_front,printed,3.66,68.2,114.0,-132.1,
+landing_gear,brace_clip_L_rear,printed,3.66,-68.2,114.0,-132.1,
+landing_gear,brace_L_CF10x8,frame,5.61,-0.0,114.0,-132.0,10/8 mm carbon tube
+landing_gear,skid_R_CF12x10,frame,22.12,0.0,-150.0,-246.0,12/10 mm carbon tube
+landing_gear,skid_cap_-1_1,printed,1.73,201.0,-150.0,-246.0,
+landing_gear,skid_cap_-1_-1,printed,1.73,-201.0,-150.0,-246.0,
+landing_gear,brace_clip_R_front,printed,3.66,68.2,-114.0,-132.1,
+landing_gear,brace_clip_R_rear,printed,3.66,-68.2,-114.0,-132.1,
+landing_gear,brace_R_CF10x8,frame,5.61,-0.0,-114.0,-132.0,10/8 mm carbon tube
+misc,"silicone wire offcuts, solder, zip ties, foam tape, Loctite (allowance)",allowance,35.0,0,0,0,estimate

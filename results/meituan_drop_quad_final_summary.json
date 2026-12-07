@@ -1,0 +1,184 @@
+{
+ "airframe": "Quad 550 (Fauzan's Option A size)",
+ "total_g": 2350.0,
+ "cg_mm": [
+  -0.6,
+  -1.4,
+  -1.5
+ ],
+ "instances": 414,
+ "unique_shapes": 124,
+ "printed": {
+  "Arm clamp, upper half": {
+   "qty": 4,
+   "material": "PETG-CF, 5 walls, 60% gyroid",
+   "mass_each_g": 14.3,
+   "note": ""
+  },
+  "Arm clamp, lower half": {
+   "qty": 4,
+   "material": "PETG-CF, 5 walls, 60% gyroid",
+   "mass_each_g": 14.3,
+   "note": ""
+  },
+  "Motor mount saddle": {
+   "qty": 4,
+   "material": "PETG-CF, 6 walls, 80% gyroid",
+   "mass_each_g": 15.3,
+   "note": ""
+  },
+  "Motor mount clamp cap (nut traps)": {
+   "qty": 4,
+   "material": "PETG-CF, 6 walls, 80% gyroid",
+   "mass_each_g": 15.0,
+   "note": ""
+  },
+  "Motor plate (16x19 M3 countersunk)": {
+   "qty": 4,
+   "material": "PETG-CF, 100% infill",
+   "mass_each_g": 11.4,
+   "note": ""
+  },
+  "Arm end plug": {
+   "qty": 4,
+   "material": "TPU 95A",
+   "mass_each_g": 2.8,
+   "note": ""
+  },
+  "ESC pod with snap rings": {
+   "qty": 4,
+   "material": "PETG, 3 walls",
+   "mass_each_g": 8.0,
+   "note": ""
+  },
+  "Side skirt (lips locate it between the plates)": {
+   "qty": 8,
+   "material": "PETG, 2 walls",
+   "mass_each_g": 2.4,
+   "note": ""
+  },
+  "Canopy shell (print upright, tree supports inside)": {
+   "qty": 1,
+   "material": "PETG, 1.6 mm wall (4 lines of 0.4 mm)",
+   "mass_each_g": 90.0,
+   "note": ""
+  },
+  "Canopy front catch": {
+   "qty": 1,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 3.9,
+   "note": ""
+  },
+  "Quarter-turn canopy stud (printed fastener)": {
+   "qty": 2,
+   "material": "PETG, 100% infill",
+   "mass_each_g": 1.1,
+   "note": ""
+  },
+  "Quarter-turn receptacle (under top plate)": {
+   "qty": 2,
+   "material": "PETG-CF, 100% infill",
+   "mass_each_g": 1.8,
+   "note": ""
+  },
+  "Battery tray": {
+   "qty": 1,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 33.6,
+   "note": ""
+  },
+  "Nose bracket (camera + forward lidar)": {
+   "qty": 1,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 10.6,
+   "note": ""
+  },
+  "Up-lidar cradle (glued in canopy)": {
+   "qty": 1,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 5.3,
+   "note": ""
+  },
+  "Side ToF pod": {
+   "qty": 2,
+   "material": "PETG",
+   "mass_each_g": 3.9,
+   "note": ""
+  },
+  "Flow sensor pod": {
+   "qty": 1,
+   "material": "PETG",
+   "mass_each_g": 15.2,
+   "note": ""
+  },
+  "GPS folding mast base": {
+   "qty": 1,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 9.9,
+   "note": ""
+  },
+  "GPS dome cover": {
+   "qty": 1,
+   "material": "PETG white, 1.6 mm",
+   "mass_each_g": 11.9,
+   "note": ""
+  },
+  "Winch housing with line funnel": {
+   "qty": 1,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 26.7,
+   "note": ""
+  },
+  "Winch spool": {
+   "qty": 1,
+   "material": "PETG",
+   "mass_each_g": 7.6,
+   "note": ""
+  },
+  "Rod rail with 3 guides (rod left out: rod under redesign)": {
+   "qty": 1,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 43.5,
+   "note": ""
+  },
+  "Landing-gear socket v2 (26 mm boss, 4 inserts)": {
+   "qty": 4,
+   "material": "PETG-CF, 100% infill, print base-down",
+   "mass_each_g": 27.2,
+   "note": ""
+  },
+  "Skid T-joint": {
+   "qty": 4,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 10.4,
+   "note": ""
+  },
+  "Skid end plug / foot": {
+   "qty": 4,
+   "material": "TPU 95A",
+   "mass_each_g": 1.7,
+   "note": ""
+  },
+  "Brace clip (ring on the leg + brace socket)": {
+   "qty": 4,
+   "material": "PETG-CF, 3 walls, 25% gyroid",
+   "mass_each_g": 3.7,
+   "note": ""
+  }
+ },
+ "fasteners": {
+  "M3 x 35 socket head cap screw (DIN 912)": 32,
+  "M3 nyloc nut (DIN 985)": 46,
+  "M3 x 8 countersunk screw (DIN 7991)": 16,
+  "M3 x 16 socket head cap screw (DIN 912)": 4,
+  "M3 x 10 countersunk screw (DIN 7991)": 4,
+  "M3 x 25 socket head cap screw (DIN 912)": 4,
+  "M3 nylon hex standoff 3 mm": 4,
+  "M3 nylon hex standoff 6 mm": 4,
+  "M3 silicone damping grommet": 4,
+  "M3 x 10 socket head cap screw (DIN 912)": 2,
+  "M3 x 5 socket head cap screw (DIN 912)": 2,
+  "M3 x 8 socket head cap screw (DIN 912)": 23,
+  "M3 x 5.7 brass heat-set insert": 23
+ }
+}

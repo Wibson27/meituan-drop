@@ -1,0 +1,34 @@
+{
+ "quad": {
+  "canopy_height_mm": 60.0,
+  "clearances_mm": {
+   "pack to canopy shell": 9.18,
+   "straps to canopy shell": 10.51,
+   "leads to canopy shell": 4.26,
+   "pack to lidar cradle": 4.4,
+   "straps to lidar cradle": 2.06,
+   "leads to lidar cradle": 25.19,
+   "pack to upward lidar": 2.15,
+   "straps to upward lidar": 8.19,
+   "leads to upward lidar": 31.17
+  },
+  "closest_mm": 2.06,
+  "closest": "straps to lidar cradle"
+ },
+ "quad8k": {
+  "canopy_height_mm": 80.0,
+  "clearances_mm": {
+   "pack to canopy shell": 4.05,
+   "straps to canopy shell": 14.58,
+   "leads to canopy shell": 3.22,
+   "pack to lidar cradle": 9.4,
+   "straps to lidar cradle": 8.44,
+   "leads to lidar cradle": 26.98,
+   "pack to upward lidar": 7.19,
+   "straps to upward lidar": 13.06,
+   "leads to upward lidar": 33.35
+  },
+  "closest_mm": 3.22,
+  "closest": "leads to canopy shell"
+ }
+}

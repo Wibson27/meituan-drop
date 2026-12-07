@@ -1,0 +1,307 @@
+{
+ "kind": "quad",
+ "front_prop_tip_mm": 321.45,
+ "door_w_mm": 300.0,
+ "clearance_mm": 150.0,
+ "stand_off_mm": 771.45,
+ "reach_needed_mm": 921.45,
+ "rod_ordered_mm": 900.0,
+ "hold_xyz_mm": [
+  -771.45,
+  205.0,
+  1317.0
+ ],
+ "target": {
+  "row_from_bottom": 7,
+  "col": 2,
+  "opening_z0_mm": 1207.0,
+  "opening_h_mm": 150,
+  "yc_mm": 165.0
+ },
+ "rail_axis_drone_mm": [
+  -40.0,
+  -35.0
+ ],
+ "doors": [
+  {
+   "name": "door_r1_c1",
+   "row": 0,
+   "col": 0,
+   "h": 200,
+   "hinge": [
+    0.0,
+    -315.0,
+    42.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r1_c2",
+   "row": 0,
+   "col": 1,
+   "h": 200,
+   "hinge": [
+    0.0,
+    315.0,
+    42.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r2_c1",
+   "row": 1,
+   "col": 0,
+   "h": 200,
+   "hinge": [
+    0.0,
+    -315.0,
+    260.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r2_c2",
+   "row": 1,
+   "col": 1,
+   "h": 200,
+   "hinge": [
+    0.0,
+    315.0,
+    260.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r3_c1",
+   "row": 2,
+   "col": 0,
+   "h": 200,
+   "hinge": [
+    0.0,
+    -315.0,
+    478.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r3_c2",
+   "row": 2,
+   "col": 1,
+   "h": 200,
+   "hinge": [
+    0.0,
+    315.0,
+    478.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r4_c1",
+   "row": 3,
+   "col": 0,
+   "h": 150,
+   "hinge": [
+    0.0,
+    -315.0,
+    696.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r4_c2",
+   "row": 3,
+   "col": 1,
+   "h": 150,
+   "hinge": [
+    0.0,
+    315.0,
+    696.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r5_c1",
+   "row": 4,
+   "col": 0,
+   "h": 150,
+   "hinge": [
+    0.0,
+    -315.0,
+    864.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r5_c2",
+   "row": 4,
+   "col": 1,
+   "h": 150,
+   "hinge": [
+    0.0,
+    315.0,
+    864.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r6_c1",
+   "row": 5,
+   "col": 0,
+   "h": 150,
+   "hinge": [
+    0.0,
+    -315.0,
+    1032.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r6_c2",
+   "row": 5,
+   "col": 1,
+   "h": 150,
+   "hinge": [
+    0.0,
+    315.0,
+    1032.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r7_c1",
+   "row": 6,
+   "col": 0,
+   "h": 150,
+   "hinge": [
+    0.0,
+    -315.0,
+    1200.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r7_c2_OPEN_target",
+   "row": 6,
+   "col": 1,
+   "h": 150,
+   "hinge": [
+    0.0,
+    315.0,
+    1200.0
+   ],
+   "sign": 1,
+   "open_deg": 90.0,
+   "target": true
+  },
+  {
+   "name": "door_r8_c1",
+   "row": 7,
+   "col": 0,
+   "h": 200,
+   "hinge": [
+    0.0,
+    -315.0,
+    1368.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r8_c2",
+   "row": 7,
+   "col": 1,
+   "h": 200,
+   "hinge": [
+    0.0,
+    315.0,
+    1368.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r9_c1",
+   "row": 8,
+   "col": 0,
+   "h": 200,
+   "hinge": [
+    0.0,
+    -315.0,
+    1586.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r9_c2",
+   "row": 8,
+   "col": 1,
+   "h": 200,
+   "hinge": [
+    0.0,
+    315.0,
+    1586.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r10_c1",
+   "row": 9,
+   "col": 0,
+   "h": 200,
+   "hinge": [
+    0.0,
+    -315.0,
+    1804.0
+   ],
+   "sign": -1,
+   "open_deg": 0.0,
+   "target": false
+  },
+  {
+   "name": "door_r10_c2",
+   "row": 9,
+   "col": 1,
+   "h": 200,
+   "hinge": [
+    0.0,
+    315.0,
+    1804.0
+   ],
+   "sign": 1,
+   "open_deg": 0.0,
+   "target": false
+  }
+ ]
+}

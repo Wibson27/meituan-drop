@@ -1,0 +1,14 @@
+{
+  "name": "meituan-drop-docs",
+  "private": true,
+  "description": "Builds the Meituan-Drop Word documents from the pipeline's JSON results and figures",
+  "scripts": {
+    "report": "node build_report.js",
+    "setups": "node build_setups.js",
+    "fauzan": "node build_fauzan.js",
+    "all": "node build_report.js && node build_setups.js && node build_fauzan.js"
+  },
+  "dependencies": {
+    "docx": "^9.5.0"
+  }
+}
